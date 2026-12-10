@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adv. Ganesh Bandi · Advocate, Telangana High Court · Hyderabad</title>
+<meta name="description" content="Adv. Ganesh Bandi — advocate before the Telangana High Court and courts across Hyderabad. Civil, criminal, family, commercial and writ matters. Free first consultation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ebony:#12110F; --ebony-2:#1C1A17; --ebony-3:#2A2723;
+  --ivory:#F6F2EB; --sand:#ECE5D9; --white:#FFFFFF;
+  --ink:#1B1A17; --muted:#6E685F; --faint:#9A938A; --line:#E2DACB; --line-d:rgba(255,255,255,.12);
+  --bronze:#B06A3B; --bronze-d:#924F25; --bronze-l:#E3B48F; --bronze-t:#F4E6DA;
+  --serif:'Playfair Display',Georgia,serif; --sans:'Manrope',system-ui,-apple-system,sans-serif;
+  --wrap:1280px; --r:18px; --r-lg:28px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--sans);background:var(--ivory);color:var(--ink);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 40px}
+.i{width:18px;height:18px;flex:none;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--bronze)}
+.eyebrow::before{content:"";width:32px;height:1px;background:currentColor}
+.eyebrow.c::after{content:"";width:32px;height:1px;background:currentColor}
+.dark .eyebrow{color:var(--bronze-l)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em}
+h1 em,h2 em,h3 em{font-style:italic;font-weight:400;color:var(--bronze)}
+.dark h1 em,.dark h2 em{color:var(--bronze-l)}
+h2{font-size:clamp(38px,4.4vw,62px)}
+.lead{font-size:18px;color:var(--muted);line-height:1.75}
+.dark .lead{color:#B9B2A7}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:56px;padding:0 30px;border-radius:999px;font-size:15px;font-weight:600;letter-spacing:.01em;transition:all .3s var(--ease);white-space:nowrap}
+.btn .i{width:16px;height:16px;transition:transform .3s var(--ease)}
+.btn:hover .i{transform:translateX(4px)}
+.btn-bronze{background:var(--bronze);color:#fff}
+.btn-bronze:hover{background:var(--bronze-d)}
+.btn-ink{background:var(--ebony);color:#fff}
+.btn-ink:hover{background:var(--ebony-3)}
+.btn-glass{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px)}
+.btn-glass:hover{background:#fff;color:var(--ebony)}
+.btn-outline{border:1px solid var(--ink)}
+.btn-outline:hover{background:var(--ink);color:#fff}
+
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}*{animation:none!important}}
+
+/* ---------------- NAV ---------------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:60;transition:background .4s,box-shadow .4s,color .4s;color:#fff}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:92px;transition:height .4s}
+.nav.solid{background:rgba(246,242,235,.94);backdrop-filter:blur(14px);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.nav.solid .wrap{height:76px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand .m{width:46px;height:46px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;font-family:var(--serif);font-size:18px;font-style:italic;opacity:.95}
+.brand b{display:block;font-family:var(--serif);font-weight:500;font-size:22px;line-height:1.1}
+.brand small{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.7;margin-top:3px}
+.links{display:flex;gap:6px}
+.links a{position:relative;padding:10px 16px;font-size:14.5px;font-weight:500;opacity:.88;transition:opacity .2s}
+.links a::after{content:"";position:absolute;left:16px;right:16px;bottom:4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.links a:hover{opacity:1}.links a:hover::after{transform:scaleX(1)}
+.nav-r{display:flex;align-items:center;gap:18px}
+.nav-r .tel{display:flex;align-items:center;gap:10px;font-size:14.5px;font-weight:600}
+.nav-r .tel span.ic{width:38px;height:38px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;opacity:.9}
+.nav .btn{height:48px;padding:0 24px;font-size:14px}
+.nav:not(.solid) .btn-ink{background:#fff;color:var(--ebony)}
+.burger{display:none;width:48px;height:48px;border-radius:50%;border:1px solid currentColor;place-items:center}
+
+.drawer{position:fixed;inset:0;z-index:90;background:var(--ebony);color:#fff;padding:24px 28px 36px;display:flex;flex-direction:column;clip-path:circle(0 at calc(100% - 52px) 46px);transition:clip-path .6s var(--ease)}
+.drawer.open{clip-path:circle(150% at calc(100% - 52px) 46px)}
+.drawer .top{display:flex;justify-content:space-between;align-items:center;height:56px;margin-bottom:28px}
+.drawer nav a{display:flex;justify-content:space-between;align-items:center;font-family:var(--serif);font-size:36px;padding:14px 0;border-bottom:1px solid var(--line-d)}
+.drawer .foot{margin-top:auto;display:grid;gap:12px}
+.drawer .foot p{font-size:14px;color:#B9B2A7}
+
+/* ---------------- HERO ---------------- */
+.hero{position:relative;min-height:100vh;min-height:100svh;color:#fff;display:flex;align-items:flex-end;overflow:hidden;background:var(--ebony)}
+.hero .bg{position:absolute;inset:-6% 0 0;background:url(assets/gb/high-court.jpg) center 62%/cover;transform:scale(1.06);animation:heroZoom 14s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(18,17,15,.94) 0%,rgba(18,17,15,.78) 42%,rgba(18,17,15,.35) 100%),
+  linear-gradient(0deg,rgba(18,17,15,.9) 0%,rgba(18,17,15,0) 40%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:150px;padding-bottom:64px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:64px;align-items:end}
+.hero h1{font-size:clamp(52px,6.8vw,100px);line-height:1.02;margin:26px 0 28px;max-width:11.5em}
+.hero .lead{max-width:34em;color:#D5CEC3}
+.hero .acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:40px}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:72px;border-top:1px solid var(--line-d)}
+.hero-stats div{padding:26px 24px 0 0}
+.hero-stats b{display:block;font-family:var(--serif);font-weight:400;font-size:44px;line-height:1}
+.hero-stats>div>span{display:block;font-size:13px;color:#A8A196;margin-top:10px;letter-spacing:.02em}
+.quick{background:rgba(28,26,23,.62);backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2);border:1px solid var(--line-d);border-radius:var(--r-lg);padding:34px 32px 30px}
+.quick h3{font-size:28px;margin-bottom:6px}
+.quick p.s{font-size:14px;color:#B9B2A7;margin-bottom:22px}
+.qf{display:grid;gap:12px}
+.qf input,.qf select{height:54px;padding:0 18px;border-radius:14px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff;font-size:15px;outline:none;transition:.2s;appearance:none;-webkit-appearance:none}
+.qf select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23fff' stroke-width='1.6'%3E%3Cpath d='M2 4l4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 18px center}
+.qf select option{color:var(--ink)}
+.qf input::placeholder{color:#9A938A}
+.qf input:focus,.qf select:focus{border-color:var(--bronze-l);background:rgba(255,255,255,.1)}
+.qf input.err{border-color:#E58A6A}
+.qf .btn{width:100%;margin-top:6px}
+.quick .ok{display:none;text-align:center;padding:24px 0}
+.quick.sent .qf{display:none}.quick.sent .ok{display:block}
+.quick .ok .c{width:60px;height:60px;border-radius:50%;background:rgba(227,180,143,.15);color:var(--bronze-l);display:grid;place-items:center;margin:0 auto 18px}
+.quick .note{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:12.5px;color:#A8A196}
+.quick .note .dot{width:8px;height:8px;border-radius:50%;background:#5CC28A;box-shadow:0 0 0 4px rgba(92,194,138,.18)}
+.scroll-cue{position:absolute;z-index:3;left:50%;bottom:22px;transform:translateX(-50%);width:26px;height:42px;border:1px solid rgba(255,255,255,.35);border-radius:20px}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:3px;height:8px;border-radius:2px;background:#fff;transform:translateX(-50%);animation:cue 2s infinite}
+@keyframes cue{0%{opacity:0;transform:translate(-50%,0)}40%{opacity:1}100%{opacity:0;transform:translate(-50%,14px)}}
+
+/* ---------------- MARQUEE ---------------- */
+.marquee{background:var(--bronze);color:#fff;overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;animation:mq 38s linear infinite;padding:22px 0}
+.marquee span{font-family:var(--serif);font-size:26px;font-style:italic;display:inline-flex;align-items:center;gap:36px;padding-right:36px}
+.marquee span::after{content:"✦";font-style:normal;font-size:14px;opacity:.7}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------------- INTRO ---------------- */
+.sec{padding:140px 0}
+.intro .grid{display:grid;grid-template-columns:1fr 1.5fr;gap:90px;align-items:start}
+.intro .stack{position:relative;padding-bottom:70px}
+.intro .stack .a{border-radius:var(--r-lg);overflow:hidden;aspect-ratio:3/4}
+.intro .stack .a img,.intro .stack .b img{width:100%;height:100%;object-fit:cover}
+.intro .stack .b{position:absolute;right:-40px;bottom:0;width:58%;aspect-ratio:1;border-radius:var(--r);overflow:hidden;border:8px solid var(--ivory)}
+.intro .stack .seal{position:absolute;left:-30px;top:40px;width:128px;height:128px;border-radius:50%;background:var(--ebony);color:#fff;display:grid;place-items:center;text-align:center}
+.intro .stack .seal svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 22s linear infinite}
+.intro .stack .seal b{font-family:var(--serif);font-size:34px;font-weight:400;line-height:1}
+.intro .stack .seal small{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze-l);margin-top:2px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.statement{font-family:var(--serif);font-size:clamp(28px,2.7vw,40px);line-height:1.32;margin:24px 0 36px;font-weight:400}
+.statement mark{background:none;color:var(--bronze);font-style:italic}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);margin-top:8px}
+.pillars div{padding:26px 26px 0 0}
+.pillars div+div{padding-left:26px;border-left:1px solid var(--line)}
+.pillars .n{font-family:var(--serif);font-style:italic;color:var(--bronze);font-size:18px}
+.pillars h4{font-family:var(--serif);font-weight:500;font-size:22px;margin:8px 0 6px}
+.pillars p{font-size:14.5px;color:var(--muted)}
+.sign{display:flex;align-items:center;gap:18px;margin-top:44px}
+.sign .who b{display:block;font-family:var(--serif);font-size:20px;font-weight:500}
+.sign .who span{font-size:13.5px;color:var(--muted)}
+
+/* ---------------- PRACTICE BENTO ---------------- */
+.practice{background:var(--ebony);color:#fff}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:48px;margin-bottom:60px}
+.sec-head h2{margin-top:18px;max-width:12em}
+.sec-head .lead{max-width:28em}
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:270px;gap:18px}
+.card{position:relative;border-radius:var(--r-lg);overflow:hidden;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;padding:30px;color:#fff;background:var(--ebony-2)}
+.card.big{grid-column:span 2;grid-row:span 2;padding:40px}
+.card.wide{grid-column:span 2}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.1s var(--ease),filter .6s}
+.card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,17,15,.05) 0%,rgba(18,17,15,.55) 50%,rgba(18,17,15,.92) 100%);transition:background .5s}
+.card:hover img{transform:scale(1.07)}
+.card:hover::before{background:linear-gradient(180deg,rgba(18,17,15,.25) 0%,rgba(18,17,15,.7) 45%,rgba(18,17,15,.95) 100%)}
+.card .top{position:absolute;top:26px;left:30px;right:26px;display:flex;justify-content:space-between;align-items:center}
+.card.big .top{top:36px;left:40px;right:36px}
+.card .num{font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--bronze-l)}
+.card .go{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.12);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;transition:.35s var(--ease)}
+.card:hover .go{background:var(--bronze);border-color:var(--bronze);transform:rotate(-45deg)}
+.card h3{font-size:28px;line-height:1.15}
+.card.big h3{font-size:44px}
+.card p{font-size:14.5px;color:#CFC8BD;margin-top:8px;max-width:34em}
+.card .tags{display:flex;flex-wrap:wrap;gap:6px;max-height:0;opacity:0;overflow:hidden;transition:max-height .5s var(--ease),opacity .4s,margin .5s}
+.card:hover .tags,.card:focus-visible .tags,.card.big .tags{max-height:80px;opacity:1;margin-top:16px}
+.card .tags span{font-size:12.5px;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
+
+/* ---------------- COUNSEL ---------------- */
+.counsel .grid{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--white);border-radius:32px;overflow:hidden;box-shadow:0 40px 80px -40px rgba(27,26,23,.25)}
+.portrait{position:relative;min-height:640px;background:var(--ebony);overflow:hidden}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.portrait::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,17,15,.95) 0%,rgba(18,17,15,.2) 60%)}
+.portrait .mono{position:absolute;inset:0;z-index:2;display:grid;place-items:center;padding-bottom:120px}
+.portrait .mono span{width:190px;height:190px;border-radius:50%;border:1px solid rgba(227,180,143,.6);display:grid;place-items:center;font-family:var(--serif);font-size:76px;font-style:italic;color:var(--bronze-l);box-shadow:0 0 0 14px rgba(227,180,143,.08)}
+.portrait .cap{position:absolute;z-index:2;left:44px;right:44px;bottom:40px;color:#fff}
+.portrait .cap small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--bronze-l)}
+.portrait .cap b{display:block;font-family:var(--serif);font-weight:500;font-size:38px;margin-top:6px}
+.portrait .cap span{font-size:14.5px;color:#B9B2A7}
+.bio{padding:64px 60px}
+.bio h2{font-size:clamp(34px,3.4vw,48px);margin:18px 0 20px}
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:34px 0}
+.cred{background:var(--ivory);border-radius:var(--r);padding:22px}
+.cred .ic{width:42px;height:42px;border-radius:12px;background:var(--white);color:var(--bronze);display:grid;place-items:center;margin-bottom:14px}
+.cred b{display:block;font-size:15px;font-weight:700}
+.cred span{font-size:13.5px;color:var(--muted);line-height:1.5}
+.courts{display:flex;flex-wrap:wrap;gap:8px}
+.courts span{font-size:13.5px;padding:8px 14px;border-radius:999px;border:1px solid var(--line)}
+
+/* ---------------- PROCESS ---------------- */
+.process{background:var(--sand)}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative;margin-top:20px}
+.timeline::before{content:"";position:absolute;left:0;right:0;top:34px;height:1px;background:linear-gradient(90deg,var(--bronze) 0 var(--prog,0%),#D3C9B8 var(--prog,0%) 100%)}
+.tl{position:relative}
+.tl .dot{width:68px;height:68px;border-radius:50%;background:var(--ivory);border:1px solid #D3C9B8;display:grid;place-items:center;font-family:var(--serif);font-size:24px;font-style:italic;color:var(--bronze);position:relative;z-index:1;transition:.4s var(--ease)}
+.tl:hover .dot{background:var(--bronze);border-color:var(--bronze);color:#fff}
+.tl h4{font-family:var(--serif);font-weight:500;font-size:26px;margin:28px 0 10px}
+.tl p{font-size:15px;color:var(--muted);max-width:22em}
+
+/* ---------------- TESTIMONIALS ---------------- */
+.reviews{background:var(--ebony);color:#fff;position:relative;overflow:hidden}
+.reviews .big-q{position:absolute;right:4%;top:40px;font-family:var(--serif);font-size:420px;line-height:1;color:rgba(227,180,143,.06);pointer-events:none}
+.rv-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:90px;align-items:center;position:relative}
+.score{display:flex;align-items:center;gap:20px;margin-top:36px;padding-top:30px;border-top:1px solid var(--line-d)}
+.score b{font-family:var(--serif);font-size:68px;font-weight:400;line-height:1}
+.stars{display:flex;gap:3px;color:var(--bronze-l)}
+.stars svg{width:18px;height:18px;fill:currentColor}
+.score span{display:block;font-size:13.5px;color:#A8A196;margin-top:6px}
+.slider{position:relative}
+.slide{display:none}
+.slide.on{display:block;animation:fadeUp .7s var(--ease)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.slide .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--bronze-l);margin-bottom:22px}
+.slide blockquote{font-family:var(--serif);font-size:clamp(28px,3vw,42px);line-height:1.3;font-weight:400}
+.slide .who{display:flex;align-items:center;gap:16px;margin-top:40px}
+.slide .av{width:56px;height:56px;border-radius:50%;background:var(--bronze);display:grid;place-items:center;font-family:var(--serif);font-size:22px}
+.slide .who b{display:block;font-size:16px}
+.slide .who span{font-size:14px;color:#A8A196}
+.sl-nav{display:flex;align-items:center;gap:18px;margin-top:48px}
+.sl-nav button.ar{width:54px;height:54px;border-radius:50%;border:1px solid var(--line-d);display:grid;place-items:center;transition:.3s}
+.sl-nav button.ar:hover{background:#fff;color:var(--ebony)}
+.bars{display:flex;gap:8px;margin-left:12px}
+.bars button{width:40px;height:3px;border-radius:2px;background:rgba(255,255,255,.18);position:relative;overflow:hidden}
+.bars button.on::after{content:"";position:absolute;inset:0;background:var(--bronze-l);animation:bar 7s linear forwards}
+@keyframes bar{from{transform:translateX(-100%)}to{transform:none}}
+
+/* ---------------- GUIDES ---------------- */
+.guides{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.guide{background:var(--white);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;transition:transform .5s var(--ease),box-shadow .5s}
+.guide:hover{transform:translateY(-8px);box-shadow:0 30px 60px -30px rgba(27,26,23,.3)}
+.guide .im{aspect-ratio:16/10;overflow:hidden}
+.guide .im img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.guide:hover .im img{transform:scale(1.06)}
+.guide .bd{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+.guide .cat{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--bronze)}
+.guide h3{font-size:26px;margin:12px 0 10px}
+.guide p{font-size:15px;color:var(--muted);flex:1}
+.guide .more{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-size:14.5px;font-weight:700}
+.guide .more .i{transition:transform .3s}
+.guide:hover .more .i{transform:translateX(4px)}
+
+/* ---------------- FAQ + CTA ---------------- */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.cta-card{position:sticky;top:110px;border-radius:var(--r-lg);overflow:hidden;color:#fff;padding:52px 48px;background:var(--ebony);isolation:isolate}
+.cta-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.35}
+.cta-card::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(160deg,rgba(176,106,59,.85),rgba(18,17,15,.92) 60%)}
+.cta-card h2{font-size:clamp(34px,3.2vw,46px);margin:16px 0 16px}
+.cta-card p{color:#E6DDD2}
+.cta-card .acts{display:flex;flex-direction:column;gap:12px;margin-top:34px}
+.cta-card .acts .btn{width:100%}
+.acc{border-top:1px solid var(--line)}
+.acc-i{border-bottom:1px solid var(--line)}
+.acc-b{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:28px 0;text-align:left;font-family:var(--serif);font-size:22px;font-weight:500}
+.acc-b .pm{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;flex:none;transition:.35s var(--ease)}
+.acc-i.open .pm{background:var(--bronze);border-color:var(--bronze);color:#fff;transform:rotate(45deg)}
+.acc-p{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
+.acc-i.open .acc-p{grid-template-rows:1fr}
+.acc-p>div{overflow:hidden}
+.acc-p p{padding:0 60px 28px 0;color:var(--muted)}
+
+/* ---------------- CONTACT ---------------- */
+.contact{position:relative;min-height:680px;display:flex;align-items:center;background:#DDD6C9}
+.contact iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) sepia(.15) contrast(.95)}
+.contact .wrap{position:relative;z-index:2;width:100%;pointer-events:none}
+.c-card{pointer-events:auto;width:min(520px,100%);background:var(--white);border-radius:var(--r-lg);padding:48px 44px;box-shadow:0 40px 80px -30px rgba(27,26,23,.4)}
+.c-card h2{font-size:42px;margin:16px 0 26px}
+.c-row{display:flex;gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.c-row .ic{width:44px;height:44px;border-radius:12px;background:var(--bronze-t);color:var(--bronze);display:grid;place-items:center;flex:none}
+.c-row small{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--faint);margin-bottom:3px}
+.c-row p,.c-row a{font-size:15.5px;line-height:1.55}
+.c-row a:hover{color:var(--bronze)}
+.c-card .acts{display:flex;gap:10px;margin-top:22px}
+.c-card .acts .btn{flex:1;height:52px}
+
+/* ---------------- FOOTER ---------------- */
+footer{background:var(--ebony);color:#A8A196;padding:100px 0 36px;overflow:hidden}
+.f-top{display:flex;justify-content:space-between;align-items:end;gap:40px;padding-bottom:64px;border-bottom:1px solid var(--line-d)}
+.f-top h2{color:#fff;font-size:clamp(40px,5vw,72px);max-width:12em}
+.f-cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:48px;padding:64px 0}
+.f-cols h5{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze-l);margin-bottom:20px}
+.f-cols ul{list-style:none;display:grid;gap:12px;font-size:15px}
+.f-cols ul a:hover{color:#fff}
+.f-cols p{font-size:15px;line-height:1.7;max-width:26em;margin-top:18px}
+.f-cols .brand{color:#fff}
+.wordmark{font-family:var(--serif);font-size:clamp(64px,13vw,200px);line-height:.85;color:rgba(255,255,255,.05);white-space:nowrap;letter-spacing:-.02em;margin:0 0 30px -6px;user-select:none}
+.f-bot{display:flex;justify-content:space-between;gap:40px;padding-top:28px;border-top:1px solid var(--line-d);font-size:12.5px;color:#7D776E}
+.f-bot p{max-width:70em}
+
+/* WhatsApp */
+.wa{position:fixed;right:26px;bottom:26px;z-index:50;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 16px 40px -10px rgba(37,211,102,.55);transition:transform .3s var(--ease)}
+.wa:hover{transform:scale(1.08)}
+.wa svg{width:30px;height:30px;fill:#fff}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:ping 2.4s infinite}
+@keyframes ping{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.5);opacity:0}}
+
+/* Disclaimer */
+.disc{position:fixed;inset:0;z-index:100;background:rgba(18,17,15,.6);backdrop-filter:blur(8px);display:grid;place-items:center;padding:20px}
+.disc[hidden]{display:none}
+.disc .box{background:var(--ivory);border-radius:var(--r-lg);max-width:560px;width:100%;padding:46px 44px;box-shadow:0 50px 100px -30px rgba(0,0,0,.5);animation:fadeUp .5s var(--ease)}
+.disc h3{font-size:36px;margin:14px 0 14px}
+.disc p,.disc li{font-size:14.5px;color:var(--muted)}
+.disc ul{margin:12px 0 0 18px;display:grid;gap:6px}
+.disc .btn{width:100%;margin-top:28px}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width:1180px){
+  .links,.nav-r .tel{display:none}
+  .burger{display:grid}
+  .hero-grid{grid-template-columns:1fr;gap:48px}
+  .quick{max-width:520px}
+  .intro .grid,.faq-grid,.rv-grid{grid-template-columns:1fr;gap:60px}
+  .intro .stack{max-width:520px}
+  .counsel .grid{grid-template-columns:1fr}
+  .portrait{min-height:520px}
+  .bento{grid-template-columns:1fr 1fr}
+  .card.big{grid-column:span 2;grid-row:span 1;min-height:380px}
+  .guides{grid-template-columns:1fr 1fr}
+  .cta-card{position:relative;top:0}
+  .f-cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+  .wrap{padding:0 22px}
+  .nav .wrap{height:76px}.nav.solid .wrap{height:68px}
+  .nav .btn{display:none}
+  .brand small{display:none}
+  .hero .wrap{padding-top:120px;padding-bottom:40px}
+  .hero h1{font-size:48px}
+  .hero .lead{font-size:16.5px}
+  .hero .acts .btn{flex:1 1 100%}
+  .hero-stats{grid-template-columns:1fr 1fr;margin-top:48px}
+  .hero-stats b{font-size:36px}
+  .quick{padding:28px 22px}
+  .scroll-cue{display:none}
+  .marquee span{font-size:20px}
+  .sec{padding:96px 0}
+  .sec-head{flex-direction:column;align-items:flex-start;gap:18px}
+  .intro .stack .b{right:-8px}
+  .intro .stack .seal{left:-8px;width:108px;height:108px}
+  .pillars{grid-template-columns:1fr}
+  .pillars div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+  .pillars div{padding:22px 0}
+  .bento{grid-template-columns:1fr;grid-auto-rows:auto}
+  .card,.card.big{min-height:340px;padding:96px 24px 26px}
+  .card .top,.card.big .top{top:24px;left:24px;right:22px}
+  .card.big,.card.wide{grid-column:span 1}
+  .card.big h3{font-size:34px}
+  .card .tags{max-height:80px;opacity:1;margin-top:14px}
+  .bio{padding:40px 24px}
+  .creds{grid-template-columns:1fr}
+  .portrait .cap{left:24px;right:24px}
+  .timeline{grid-template-columns:1fr;gap:36px}
+  .timeline::before{display:none}
+  .guides{grid-template-columns:1fr}
+  .cta-card{padding:40px 26px}
+  .acc-b{font-size:19px}
+  .acc-p p{padding-right:0}
+  .contact{min-height:0;display:block;padding:0}
+  .contact iframe{position:relative;height:320px}
+  .contact .wrap{padding:0}
+  .c-card{width:100%;border-radius:0;padding:40px 22px;box-shadow:none}
+  .f-top{flex-direction:column;align-items:flex-start}
+  .f-cols{grid-template-columns:1fr;gap:36px}
+  .f-bot{flex-direction:column;gap:12px}
+  .disc .box{padding:34px 24px}
+  .reviews .big-q{font-size:240px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="ne" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="left" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="right" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M4 8h16M8 16h12"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0M16 4.5a3.5 3.5 0 0 1 0 7M18 13.5a7 7 0 0 1 4 6.5"/></symbol>
+  <symbol id="scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></symbol>
+  <symbol id="brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3M3 13h18"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.2-.2-.5-.3z"/></symbol>
+</defs></svg>
+
+<!-- Bar Council of India disclaimer -->
+<div class="disc" id="disc" hidden role="dialog" aria-modal="true" aria-labelledby="dt">
+  <div class="box">
+    <span class="eyebrow">Bar Council of India</span>
+    <h3 id="dt">Disclaimer</h3>
+    <p>The rules of the Bar Council of India prohibit advocates from advertising or soliciting work. By continuing, you acknowledge that:</p>
+    <ul>
+      <li>you are seeking information of your own accord, without any solicitation or inducement;</li>
+      <li>the content of this website is general information and not legal advice;</li>
+      <li>using this website does not create an advocate–client relationship.</li>
+    </ul>
+    <button class="btn btn-ink" id="agree">I agree — enter website <svg class="i"><use href="#arr"/></svg></button>
+  </div>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Adv. Ganesh Bandi — home">
+      <span class="m">GB</span>
+      <span><b>Ganesh Bandi</b><small>Advocate · High Court</small></span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#practice">Practice</a>
+      <a href="#counsel">Counsel</a>
+      <a href="#guides">Guides</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-r">
+      <a class="tel" href="tel:+919603155144"><span class="ic"><svg class="i" style="width:16px;height:16px"><use href="#phone"/></svg></span>+91 96031 55144</a>
+      <a class="btn btn-ink" href="#book">Book consultation</a>
+      <button class="burger" id="open" aria-label="Open menu"><svg class="i"><use href="#menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="top">
+    <span class="brand"><span class="m">GB</span></span>
+    <button class="burger" style="display:grid" id="close" aria-label="Close menu"><svg class="i"><use href="#x"/></svg></button>
+  </div>
+  <nav>
+    <a href="#about">About <svg class="i"><use href="#ne"/></svg></a>
+    <a href="#practice">Practice <svg class="i"><use href="#ne"/></svg></a>
+    <a href="#counsel">Counsel <svg class="i"><use href="#ne"/></svg></a>
+    <a href="#guides">Guides <svg class="i"><use href="#ne"/></svg></a>
+    <a href="#contact">Contact <svg class="i"><use href="#ne"/></svg></a>
+  </nav>
+  <div class="foot">
+    <p>Mon – Sat · 10 AM – 6 PM · Somajiguda, Hyderabad</p>
+    <a class="btn btn-bronze" href="#book">Book a free consultation</a>
+    <a class="btn btn-glass" href="tel:+919603155144">Call +91 96031 55144</a>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero dark">
+  <div class="bg" role="img" aria-label="Scales of justice and a judge's gavel"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow rv">Telangana High Court · Hyderabad</span>
+        <h1 class="rv d1">Your matter, argued with <em>conviction.</em></h1>
+        <p class="lead rv d2">For over fifteen years, Adv. Ganesh Bandi has represented individuals, families and businesses before the Telangana High Court and courts across Hyderabad.</p>
+        <div class="acts rv d3">
+          <a href="#book" class="btn btn-bronze">Book a free consultation <svg class="i"><use href="#arr"/></svg></a>
+          <a href="#practice" class="btn btn-glass">Explore practice areas</a>
+        </div>
+      </div>
+      <div class="quick rv d3" id="book">
+        <h3>Request a call back</h3>
+        <p class="s">Your first consultation is free.</p>
+        <form class="qf" id="qf" novalidate>
+          <label class="sr" for="qn" style="position:absolute;left:-9999px">Your name</label>
+          <input id="qn" autocomplete="name" placeholder="Your name">
+          <label for="qp" style="position:absolute;left:-9999px">Phone number</label>
+          <input id="qp" type="tel" inputmode="tel" autocomplete="tel" placeholder="Phone number">
+          <label for="qm" style="position:absolute;left:-9999px">Matter type</label>
+          <select id="qm">
+            <option>Civil &amp; property</option>
+            <option>Criminal / bail</option>
+            <option>Family &amp; matrimonial</option>
+            <option>Corporate &amp; commercial</option>
+            <option>Writ petition / High Court</option>
+            <option>Legal documentation</option>
+            <option>Something else</option>
+          </select>
+          <button class="btn btn-bronze" type="submit">Request call back <svg class="i"><use href="#arr"/></svg></button>
+        </form>
+        <div class="ok" aria-live="polite">
+          <div class="c"><svg class="i" style="width:26px;height:26px;stroke-width:2.2"><use href="#check"/></svg></div>
+          <h3 style="font-size:26px">Thank you, <span id="okn"></span>.</h3>
+          <p class="s" style="margin:8px 0 0">We'll call you on <b id="okp" style="color:#fff"></b> to fix a time.</p>
+        </div>
+        <div class="note"><span class="dot"></span>Chamber open Mon – Sat, 10 AM – 6 PM</div>
+      </div>
+    </div>
+    <div class="hero-stats rv d4">
+      <div><b><span data-n="15">15</span>+</b><span>Years at the Bar</span></div>
+      <div><b><span data-n="1500">1,500</span>+</b><span>Cases handled</span></div>
+      <div><b>6</b><span>Areas of practice</span></div>
+      <div><b>5.0</b><span>Client rating</span></div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll down"></a>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Civil &amp; Property</span><span>Criminal Defence</span><span>Bail &amp; Anticipatory Bail</span><span>Family &amp; Matrimonial</span><span>Corporate &amp; Commercial</span><span>Arbitration</span><span>Writ Petitions</span><span>Legal Documentation</span>
+    <span>Civil &amp; Property</span><span>Criminal Defence</span><span>Bail &amp; Anticipatory Bail</span><span>Family &amp; Matrimonial</span><span>Corporate &amp; Commercial</span><span>Arbitration</span><span>Writ Petitions</span><span>Legal Documentation</span>
+  </div>
+</div>
+
+<!-- INTRO -->
+<section class="sec intro" id="about">
+  <div class="wrap grid">
+    <div class="stack rv">
+      <div class="a"><img src="assets/gb/civil-cases.jpg" alt="Statue of Lady Justice"></div>
+      <div class="b"><img src="assets/gb/chamber-office.jpg" alt="The chamber at Somajiguda"></div>
+      <div class="seal">
+        <svg viewBox="0 0 128 128" aria-hidden="true"><defs><path id="c" d="M64,64 m-50,0 a50,50 0 1,1 100,0 a50,50 0 1,1 -100,0"/></defs><text font-size="9.5" letter-spacing="3.2" fill="#E3B48F" font-family="Manrope" font-weight="600"><textPath href="#c">YEARS OF PRACTICE · HYDERABAD · </textPath></text></svg>
+        <div><b>15+</b><small>Years</small></div>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow rv">About the chamber</span>
+      <p class="statement rv d1">Legal counsel built on <mark>integrity</mark>, explained with <mark>clarity</mark>, and argued with <mark>strong courtroom advocacy</mark> — from the first notice to the final order.</p>
+      <p class="lead rv d2">Adv. Ganesh Bandi is a practising advocate before the Telangana High Court and courts across Hyderabad. Every matter is studied in depth, every available remedy considered, and every client kept informed by phone and WhatsApp.</p>
+      <div class="pillars rv d3">
+        <div><span class="n">i.</span><h4>Experience</h4><p>Regular appearances before the High Court and district courts.</p></div>
+        <div><span class="n">ii.</span><h4>Transparency</h4><p>Updates after every hearing, in plain language.</p></div>
+        <div><span class="n">iii.</span><h4>Accessibility</h4><p>A chamber in Somajiguda, near Banjara Hills and Ameerpet.</p></div>
+      </div>
+      <div class="sign rv d4">
+        <a href="#counsel" class="btn btn-outline">Meet the counsel <svg class="i"><use href="#arr"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICE -->
+<section class="sec practice dark" id="practice">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Areas of practice</span><h2>Where we <em>stand</em> for you</h2></div>
+      <p class="lead rv d1">Six core practices, each handled personally by the counsel — from the first notice to the final order.</p>
+    </div>
+    <div class="bento">
+      <a href="#book" class="card big rv" data-m="Civil &amp; property">
+        <img src="assets/gb/property-disputes.jpg" alt="">
+        <div class="top"><span class="num">01</span><span class="go"><svg class="i"><use href="#arr"/></svg></span></div>
+        <h3>Civil &amp; Property Litigation</h3>
+        <p>Property disputes, partition suits, injunctions, specific performance and civil recovery matters in Hyderabad courts.</p>
+        <div class="tags"><span>Partition suits</span><span>Injunctions</span><span>Specific performance</span><span>Civil recovery</span></div>
+      </a>
+      <a href="#book" class="card wide rv d1" data-m="Criminal / bail">
+        <img src="assets/gb/court-proceedings.jpg" alt="" style="object-position:center 30%">
+        <div class="top"><span class="num">02</span><span class="go"><svg class="i"><use href="#arr"/></svg></span></div>
+        <h3>Criminal Defence</h3>
+        <p>Bail, anticipatory bail and trial defence across Telangana.</p>
+        <div class="tags"><span>Bail</span><span>Anticipatory bail</span><span>Trial defence</span></div>
+      </a>
+      <a href="#book" class="card rv d2" data-m="Family &amp; matrimonial">
+        <img src="assets/gb/family-law.jpg" alt="">
+        <div class="top"><span class="num">03</span><span class="go"><svg class="i"><use href="#arr"/></svg></span></div>
+        <h3>Family &amp; Matrimonial</h3>
+        <div class="tags"><span>Divorce</span><span>Custody</span><span>Maintenance</span></div>
+      </a>
+      <a href="#book" class="card rv d3" data-m="Corporate &amp; commercial">
+        <img src="assets/gb/corporate-law.jpg" alt="">
+        <div class="top"><span class="num">04</span><span class="go"><svg class="i"><use href="#arr"/></svg></span></div>
+        <h3>Corporate &amp; Commercial</h3>
+        <div class="tags"><span>Contracts</span><span>Arbitration</span></div>
+      </a>
+      <a href="#book" class="card wide rv" data-m="Writ petition / High Court">
+        <img src="assets/gb/high-court-matters.jpg" alt="">
+        <div class="top"><span class="num">05</span><span class="go"><svg class="i"><use href="#arr"/></svg></span></div>
+        <h3>Writ Petitions &amp; High Court</h3>
+        <p>Mandamus, certiorari and administrative-law matters before the Telangana High Court.</p>
+        <div class="tags"><span>Mandamus</span><span>Certiorari</span><span>Administrative law</span></div>
+      </a>
+      <a href="#book" class="card wide rv d1" data-m="Legal documentation">
+        <img src="assets/gb/legal-documents.jpg" alt="">
+        <div class="top"><span class="num">06</span><span class="go"><svg class="i"><use href="#arr"/></svg></span></div>
+        <h3>Legal Documentation</h3>
+        <p>Notices, agreements, affidavits, petitions and vakalatnama — quotes on WhatsApp.</p>
+        <div class="tags"><span>Legal notices</span><span>Agreements</span><span>Affidavits</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- COUNSEL -->
+<section class="sec counsel" id="counsel">
+  <div class="wrap">
+    <div class="grid rv">
+      <div class="portrait">
+        <!-- Replace with the advocate's portrait: <img src="assets/gb/portrait.jpg" alt="Adv. Ganesh Bandi" style="opacity:1"> -->
+        <img src="assets/gb/advocate-courtroom.jpg" alt="">
+        <div class="mono"><span>GB</span></div>
+        <div class="cap"><small>Principal Advocate</small><b>Adv. Ganesh Bandi</b><span>High Court Advocate, Hyderabad</span></div>
+      </div>
+      <div class="bio">
+        <span class="eyebrow">The counsel</span>
+        <h2>Fifteen years in the courts of <em>Telangana</em></h2>
+        <p class="lead" style="font-size:17px">A practising advocate before the Telangana High Court and courts across Hyderabad, with more than 1,500 cases handled across civil, criminal, family and commercial law.</p>
+        <div class="creds">
+          <div class="cred"><div class="ic"><svg class="i"><use href="#award"/></svg></div><b>Bar Council of Telangana</b><span>Enrolled advocate</span></div>
+          <div class="cred"><div class="ic"><svg class="i"><use href="#users"/></svg></div><b>TSHC Advocates Bar Association</b><span>Member</span></div>
+          <div class="cred"><div class="ic"><svg class="i"><use href="#scale"/></svg></div><b>15+ years</b><span>Trial and High Court practice</span></div>
+          <div class="cred"><div class="ic"><svg class="i"><use href="#brief"/></svg></div><b>1,500+ cases</b><span>For individuals, families and businesses</span></div>
+        </div>
+        <p style="font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);margin-bottom:12px">Appears before</p>
+        <div class="courts"><span>Telangana High Court</span><span>Courts across Hyderabad</span><span>District Courts</span><span>Criminal Courts, Telangana</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec process">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">How we work</span><h2>From your first call to the <em>final order</em></h2></div>
+      <p class="lead rv d1">A clear path, with no jargon and no surprises along the way.</p>
+    </div>
+    <div class="timeline" id="tl">
+      <div class="tl rv"><div class="dot">1</div><h4>Free consultation</h4><p>Tell us what happened — at the chamber or over the phone.</p></div>
+      <div class="tl rv d1"><div class="dot">2</div><h4>Case analysis</h4><p>We study your documents and weigh every remedy open to you.</p></div>
+      <div class="tl rv d2"><div class="dot">3</div><h4>Strategy &amp; filing</h4><p>A clear plan of action and careful drafting of every pleading.</p></div>
+      <div class="tl rv d3"><div class="dot">4</div><h4>Representation</h4><p>Strong advocacy in court, with an update after every hearing.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec reviews dark" id="reviews">
+  <div class="big-q" aria-hidden="true">“</div>
+  <div class="wrap rv-grid">
+    <div class="rv">
+      <span class="eyebrow">Client voices</span>
+      <h2 style="margin-top:18px">Trusted across <em>Hyderabad</em></h2>
+      <div class="score">
+        <b>5.0</b>
+        <div><div class="stars"><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg><svg><use href="#star"/></svg></div><span>Average rating from our clients</span></div>
+      </div>
+    </div>
+    <div class="slider rv d1">
+      <div class="slide on"><span class="tag">Property dispute</span><blockquote>“Handled my property dispute with real professionalism. Regular updates throughout, and the outcome was in our favour.”</blockquote><div class="who"><span class="av">R</span><div><b>Ramesh Kumar</b><span>Banjara Hills</span></div></div></div>
+      <div class="slide"><span class="tag">Bail application</span><blockquote>“We needed urgent help with bail. He explained the whole process to us in Hindi, and bail was secured within days.”</blockquote><div class="who"><span class="av">P</span><div><b>Priya Sharma</b><span>Secunderabad</span></div></div></div>
+      <div class="slide"><span class="tag">Commercial contract</span><blockquote>“A clear strategy and effective representation before the High Court in our commercial contract dispute.”</blockquote><div class="who"><span class="av">V</span><div><b>Venkat Reddy</b><span>HITEC City</span></div></div></div>
+      <div class="sl-nav">
+        <button class="ar" id="sp" aria-label="Previous review"><svg class="i"><use href="#left"/></svg></button>
+        <button class="ar" id="sn" aria-label="Next review"><svg class="i"><use href="#right"/></svg></button>
+        <div class="bars" id="bars"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUIDES -->
+<section class="sec" id="guides">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="rv"><span class="eyebrow">Know your rights</span><h2>Facing a legal problem? <em>Start here.</em></h2></div>
+      <p class="lead rv d1">Short, plain-language pointers for the situations clients bring to us most often.</p>
+    </div>
+    <div class="guides">
+      <a href="#book" class="guide rv" data-m="Legal documentation">
+        <div class="im"><img src="assets/gb/legal-documents.jpg" alt=""></div>
+        <div class="bd"><span class="cat">Legal notices</span><h3>Received a legal notice?</h3><p>Don't ignore it — notices often carry a deadline for reply. Bring the notice and any related papers to your consultation.</p><span class="more">Ask about your notice <svg class="i"><use href="#arr"/></svg></span></div>
+      </a>
+      <a href="#book" class="guide rv d1" data-m="Criminal / bail">
+        <div class="im"><img src="assets/gb/court-proceedings.jpg" alt="" style="object-position:center 30%"></div>
+        <div class="bd"><span class="cat">Criminal</span><h3>Worried about an arrest?</h3><p>Anticipatory bail may be available before an arrest is made. Speak to an advocate early, before you respond to anyone.</p><span class="more">Talk to us about bail <svg class="i"><use href="#arr"/></svg></span></div>
+      </a>
+      <a href="#book" class="guide rv d2" data-m="Civil &amp; property">
+        <div class="im"><img src="assets/gb/property-disputes.jpg" alt=""></div>
+        <div class="bd"><span class="cat">Property</span><h3>A dispute over family property?</h3><p>Partition, possession and title disputes turn on documents. Gather sale deeds, tax receipts and records before you meet us.</p><span class="more">Discuss your property matter <svg class="i"><use href="#arr"/></svg></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ + CTA -->
+<section class="sec" style="padding-top:0">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <span class="eyebrow">Questions</span>
+      <h2 style="margin:16px 0 36px">Good to know</h2>
+      <div class="acc" id="acc">
+      <div class="acc-i open"><button class="acc-b" aria-expanded="true">Is the first consultation free?<span class="pm"><svg class="i"><use href="#plus"/></svg></span></button><div class="acc-p"><div><p>Yes. The first consultation is free, so you can understand your legal options before taking any step in court.</p></div></div></div>
+      <div class="acc-i"><button class="acc-b" aria-expanded="false">When is the chamber open?<span class="pm"><svg class="i"><use href="#plus"/></svg></span></button><div class="acc-p"><div><p>Monday to Saturday, 10 AM to 6 PM. Sunday meetings are available by appointment.</p></div></div></div>
+      <div class="acc-i"><button class="acc-b" aria-expanded="false">How will I be kept updated?<span class="pm"><svg class="i"><use href="#plus"/></svg></span></button><div class="acc-p"><div><p>Through regular updates by phone and WhatsApp, with every development explained in plain language.</p></div></div></div>
+      <div class="acc-i"><button class="acc-b" aria-expanded="false">Can I get a quote for drafting?<span class="pm"><svg class="i"><use href="#plus"/></svg></span></button><div class="acc-p"><div><p>Yes. Quotes for document drafting and writ petition consultations are available on WhatsApp or by phone.</p></div></div></div>
+      <div class="acc-i"><button class="acc-b" aria-expanded="false">Where exactly is the chamber?<span class="pm"><svg class="i"><use href="#plus"/></svg></span></button><div class="acc-p"><div><p>Central Court Apartments, Flat 204, B Block, 2nd Floor, Raj Bhavan Road, beside the Yamaha Showroom, Somajiguda — close to Banjara Hills and Ameerpet.</p></div></div></div>
+      </div>
+    </div>
+    <div class="cta-card dark rv d1">
+      <img src="assets/gb/client-meeting.jpg" alt="">
+      <span class="eyebrow">Free first consultation</span>
+      <h2>A notice, a hearing, a dispute? <em>Talk to us first.</em></h2>
+      <p>Understand your options before you act. Call, WhatsApp or visit the chamber in Somajiguda.</p>
+      <div class="acts">
+        <a class="btn btn-bronze" href="#book">Request a call back <svg class="i"><use href="#arr"/></svg></a>
+        <a class="btn btn-glass" href="https://wa.me/919603155144" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <iframe title="Map of Raj Bhavan Road, Somajiguda, Hyderabad" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Raj%20Bhavan%20Road%2C%20Somajiguda%2C%20Hyderabad%20500082&z=15&output=embed"></iframe>
+  <div class="wrap">
+    <div class="c-card rv">
+      <span class="eyebrow">Visit the chamber</span>
+      <h2>Get in touch</h2>
+      <div class="c-row"><span class="ic"><svg class="i"><use href="#pin"/></svg></span><div><small>Address</small><p>Central Court Apartments, Flat 204, B Block, 2nd Floor, Raj Bhavan Road, beside Yamaha Showroom, Somajiguda, Hyderabad – 500082</p></div></div>
+      <div class="c-row"><span class="ic"><svg class="i"><use href="#phone"/></svg></span><div><small>Phone &amp; WhatsApp</small><a href="tel:+919603155144">+91 96031 55144</a></div></div>
+      <div class="c-row"><span class="ic"><svg class="i"><use href="#mail"/></svg></span><div><small>Email</small><a href="mailto:ganeshb.advocate@gmail.com">ganeshb.advocate@gmail.com</a></div></div>
+      <div class="c-row"><span class="ic"><svg class="i"><use href="#clock"/></svg></span><div><small>Hours</small><p>Mon – Sat, 10 AM – 6 PM · Sunday by appointment</p></div></div>
+      <div class="acts">
+        <a class="btn btn-ink" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Central+Court+Apartments+Raj+Bhavan+Road+Somajiguda+Hyderabad">Get directions</a>
+        <a class="btn btn-outline" href="tel:+919603155144">Call now</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="dark">
+  <div class="wrap">
+    <div class="f-top">
+      <h2>Need advice on a legal matter? <em>Let's talk.</em></h2>
+      <a href="#book" class="btn btn-bronze">Book a free consultation <svg class="i"><use href="#arr"/></svg></a>
+    </div>
+    <div class="f-cols">
+      <div>
+        <a href="#top" class="brand"><span class="m">GB</span><span><b>Ganesh Bandi</b><small>Advocate · High Court</small></span></a>
+        <p>Legal counsel with integrity, clarity and strong courtroom advocacy — before the Telangana High Court and courts across Hyderabad.</p>
+      </div>
+      <div><h5>Practice</h5><ul><li><a href="#practice">Civil &amp; Property</a></li><li><a href="#practice">Criminal Defence</a></li><li><a href="#practice">Family &amp; Matrimonial</a></li><li><a href="#practice">Corporate &amp; Commercial</a></li><li><a href="#practice">Writ Petitions</a></li><li><a href="#practice">Documentation</a></li></ul></div>
+      <div><h5>Chamber</h5><ul><li><a href="#about">About</a></li><li><a href="#counsel">The Counsel</a></li><li><a href="#reviews">Client voices</a></li><li><a href="#guides">Guides</a></li><li><a href="index.html">Staff portal</a></li></ul></div>
+      <div><h5>Contact</h5><ul><li><a href="tel:+919603155144">+91 96031 55144</a></li><li><a href="mailto:ganeshb.advocate@gmail.com">ganeshb.advocate@gmail.com</a></li><li>Raj Bhavan Road, Somajiguda<br>Hyderabad – 500082</li><li>Mon – Sat · 10 AM – 6 PM</li></ul></div>
+    </div>
+    <div class="wordmark" aria-hidden="true">Ganesh Bandi</div>
+    <div class="f-bot">
+      <p>This website is for general information only and does not constitute legal advice or solicitation, in accordance with the rules of the Bar Council of India. Contacting the chamber through this website does not create an advocate–client relationship.</p>
+      <span>© <span id="yr"></span> Adv. Ganesh Bandi</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/919603155144" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+(function(){
+  var $=function(s,c){return (c||document).querySelector(s)}, $$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+
+  // Disclaimer once per session
+  var d=$('#disc'),seen=false; try{seen=!!sessionStorage.getItem('gb4')}catch(e){}
+  if(!seen) d.hidden=false;
+  $('#agree').onclick=function(){d.hidden=true;try{sessionStorage.setItem('gb4','1')}catch(e){}};
+
+  // Nav: transparent over hero, solid after
+  var nav=$('#nav'), hero=$('.hero');
+  function navState(){nav.classList.toggle('solid',scrollY>60)}
+  addEventListener('scroll',navState,{passive:true}); navState();
+
+  // Drawer
+  var dr=$('#drawer');
+  function drawer(o){dr.classList.toggle('open',o);dr.setAttribute('aria-hidden',!o);document.body.style.overflow=o?'hidden':''}
+  $('#open').onclick=function(){drawer(true)}; $('#close').onclick=function(){drawer(false)};
+  $$('a',dr).forEach(function(a){a.addEventListener('click',function(){drawer(false)})});
+
+  // Reveal
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -60px 0px'});
+  $$('.rv').forEach(function(el){io.observe(el)});
+
+  // Counters
+  var co=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return; co.unobserve(e.target);
+    var el=e.target,to=+el.dataset.n,t0=performance.now();
+    (function f(t){var p=Math.min(1,(t-t0)/1800),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=v.toLocaleString('en-IN');if(p<1)requestAnimationFrame(f)})(t0);
+  })},{threshold:.6});
+  $$('[data-n]').forEach(function(el){co.observe(el)});
+
+  // Practice / guide cards preselect the matter in the hero form
+  $$('[data-m]').forEach(function(a){a.addEventListener('click',function(){
+    var v=a.getAttribute('data-m').replace('&amp;','&'), s=$('#qm');
+    for(var i=0;i<s.options.length;i++){if(s.options[i].text===v){s.selectedIndex=i}}
+    setTimeout(function(){$('#qn').focus({preventScroll:true})},700);
+  })});
+
+  // Quick form
+  var quick=$('#book');
+  $('#qf').onsubmit=function(e){
+    e.preventDefault();
+    var n=$('#qn'),p=$('#qp'),ok=true;
+    if(!n.value.trim()){n.classList.add('err');ok=false}
+    if(p.value.replace(/\D/g,'').length<10){p.classList.add('err');ok=false}
+    if(!ok){$('.qf .err').focus();return}
+    $('#okn').textContent=n.value.trim().split(/\s+/)[0]; $('#okp').textContent=p.value.trim();
+    quick.classList.add('sent');
+  };
+  $$('#qn,#qp').forEach(function(f){f.addEventListener('input',function(){f.classList.remove('err')})});
+
+  // Reviews slider
+  var sl=$$('.slide'),bars=$('#bars'),si=0,st;
+  sl.forEach(function(_,k){var b=document.createElement('button');b.setAttribute('aria-label','Review '+(k+1));b.onclick=function(){go(k)};bars.appendChild(b)});
+  function go(k){sl[si].classList.remove('on');bars.children[si].classList.remove('on');si=(k+sl.length)%sl.length;sl[si].classList.add('on');void bars.children[si].offsetWidth;bars.children[si].classList.add('on');clearTimeout(st);st=setTimeout(function(){go(si+1)},7000)}
+  $('#sp').onclick=function(){go(si-1)}; $('#sn').onclick=function(){go(si+1)}; go(0);
+
+  // Process line fills as you scroll
+  var tl=$('#tl');
+  addEventListener('scroll',function(){var r=tl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.8-r.top)/(r.height+innerHeight*.3)));tl.style.setProperty('--prog',(p*100).toFixed(1)+'%')},{passive:true});
+
+  // FAQ accordion
+  $$('#acc .acc-b').forEach(function(b){b.onclick=function(){
+    var it=b.parentNode,o=!it.classList.contains('open');
+    $$('#acc .acc-i').forEach(function(x){x.classList.remove('open');$('.acc-b',x).setAttribute('aria-expanded','false')});
+    if(o){it.classList.add('open');b.setAttribute('aria-expanded','true')}
+  }});
+
+  // Inside the staff portal, "Staff portal" returns to it
+  $$('a[href="index.html"]').forEach(function(a){a.addEventListener('click',function(e){
+    if(window.parent&&window.parent!==window){e.preventDefault();window.parent.postMessage({type:'dl-portal'},'*')}
+  })});
+
+  $('#yr').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
